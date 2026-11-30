@@ -1,0 +1,76 @@
+{
+  "source": {
+    "repository": "ExhibitOS/platform",
+    "commit": "9e16cf602de2d5483d9694764f1a702214a244bb",
+    "paths": {
+      "color": "apps/web/public/floor-textures/quiet-oak-herringbone/1/color-4e001eaaba46.png",
+      "normal": "apps/web/public/floor-textures/quiet-oak-herringbone/1/normal-21bddb22f10b.png",
+      "roughness": "apps/web/public/floor-textures/quiet-oak-herringbone/1/roughness-f889803f9d84.png",
+      "preview": "apps/web/public/material-catalogue-thumbnails/quiet-oak-herringbone/1/preview-4423a1fc11dc.png",
+      "notice": "vendor/notices/quiet-oak-herringbone-CC0-1.0.txt"
+    }
+  },
+  "material": {
+    "id": "quiet-oak-herringbone",
+    "version": 1,
+    "preset": "wood",
+    "repeatMeters": [
+      0.9,
+      0.9
+    ],
+    "credit": "ExhibitOS user (user-authored asset)",
+    "source": "User-authored ExhibitOS Quiet Oak Herringbone material",
+    "license": "CC0-1.0",
+    "licenseSource": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "changes": "Exact RGB8 color and OpenGL +Y normal from source; roughness expanded losslessly from L8 to RGB8. Thumbnail resized with Lanczos.",
+    "files": {
+      "color": {
+        "path": "assets/floor-textures/quiet-oak-herringbone/1/color-4e001eaaba46.png",
+        "mime": "image/png",
+        "bytes": 307623,
+        "sha256": "4e001eaaba464d2f742dd4480c4b523c6157bed48a1c6032c2ad5bbb60828b71",
+        "width": 2048,
+        "height": 2048,
+        "channels": 3,
+        "bitDepth": 8,
+        "colorSpace": "srgb"
+      },
+      "normal": {
+        "path": "assets/floor-textures/quiet-oak-herringbone/1/normal-21bddb22f10b.png",
+        "mime": "image/png",
+        "bytes": 33799,
+        "sha256": "21bddb22f10bb8ccb76d2ffd4fcb2ca5a5f5255b8e719c265bc0f0d0e08bb3c9",
+        "width": 2048,
+        "height": 2048,
+        "channels": 3,
+        "bitDepth": 8,
+        "colorSpace": "linear"
+      },
+      "roughness": {
+        "path": "assets/floor-textures/quiet-oak-herringbone/1/roughness-f889803f9d84.png",
+        "mime": "image/png",
+        "bytes": 294475,
+        "sha256": "f889803f9d84abb882bbe2405603a5443389187a7152061f7c043631ce85b717",
+        "width": 2048,
+        "height": 2048,
+        "channels": 3,
+        "bitDepth": 8,
+        "colorSpace": "linear"
+      },
+      "preview": {
+        "path": "assets/material-catalogue-thumbnails/quiet-oak-herringbone/1/preview-4423a1fc11dc.png",
+        "mime": "image/png",
+        "bytes": 27373,
+        "sha256": "4423a1fc11dc52075ae1882d6971c656819630098696b77608b7309d0e53c9a9",
+        "width": 256,
+        "height": 256
+      },
+      "notice": {
+        "path": "assets/floor-texture-notices/quiet-oak-herringbone-1.txt",
+        "mime": "text/plain; charset=utf-8",
+        "bytes": 860,
+        "sha256": "71cefc3ded800cc1451dbd84088916626b22d837b5f0f4177e76be2e4814d859"
+      }
+    }
+  }
+}
