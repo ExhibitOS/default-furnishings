@@ -1,5 +1,11 @@
 # ExhibitOS Default Furnishings
 
+## License scope
+
+Beginning with the first explicitly designated release that adopts this policy, this README and any other eligible ExhibitOS-owned code or documentation identified in that release are licensed under the [Apache License, Version 2.0](LICENSE). This repository currently contains no product source code.
+
+Models, textures, previews, and other asset files retain their file-specific terms. Consult the catalog manifest and the notices and provenance supplied with each asset for the scope of its CC0 dedication and any source or attribution information. The repository-level Apache license does not apply to those assets or supersede their notices or any third-party terms. Previously published tags and archives retain their original terms and notices.
+
 Version 1.5.0 contains eleven CC0 furnishing models and their exact rights notices. `manifest.json` records stable catalog identifiers, versions, paths, lengths, SHA-256 hashes and source provenance. The exit pictogram sign includes its original source and product-prepared display model. The closed exit door and exit pictogram sign are independent assets; exit links and behavior belong to an explicitly configured placed door, not the sign. The black aluminum frame includes the retained source and the product-prepared renderable; its supported attachment and fit limits are described in its provenance file.
 
 These assets preserve the existing ExhibitOS catalog bytes. Manager installation integration and offline availability require a separately verified product build. The release does not itself install or register assets.
